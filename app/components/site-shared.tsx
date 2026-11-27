@@ -6,7 +6,6 @@ export const navItems = [
   ["Tools", "#products"],
   ["Industry 4.0", "#solutions"],
   ["Micro-Machines & Tools", "#products"],
-  ["Training & Services", "#contact"],
   ["Contact Us", "/contact"],
 ] as const;
 
@@ -81,15 +80,10 @@ export const industryItems: readonly ToolItem[] = [
   },
   {
     label: "Nucmo Tools",
-    hasSubmenu: true,
-    children: ["Intelligent Tightening Control System", "Intelligent Counting Screwdriver"],
+    hasSubmenu: false,
+    href: "/tools/nucmo",
   },
-  {
-    label: "Torero Battery Tools",
-    hasSubmenu: true,
-    children: ["Clutch type screwdriver", "Electric Oil Pulse Tools"],
-  },
-  { label: "Conos", hasSubmenu: false },
+  { label: "Conos", hasSubmenu: false, href: "/tools/conos" },
 ] as const;
 
 export function Arrow({ down = false }: { down?: boolean }) {

@@ -8771,3 +8771,1504 @@ summary:focus-visible {
     padding-block: 24px;
   }
 }
+
+/* Conos brand page: a precise, high-contrast industrial product story. */
+.conos-page {
+  overflow: hidden;
+}
+
+.conos-page em {
+  color: var(--orange);
+  font-style: normal;
+}
+
+.conos-hero {
+  padding: 98px 56px 0;
+  background: var(--soft);
+}
+
+.conos-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  max-width: 1400px;
+  min-height: 660px;
+  margin: 0 auto;
+}
+
+.conos-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 62px 8vw 72px 0;
+}
+
+.conos-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 58px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.conos-breadcrumb a:hover {
+  color: var(--orange);
+}
+
+.conos-breadcrumb span:nth-child(even) {
+  color: var(--orange);
+}
+
+.conos-hero-copy .eyebrow {
+  margin-bottom: 24px;
+}
+
+.conos-hero h1 {
+  max-width: 650px;
+  font-size: clamp(78px, 9vw, 148px);
+  line-height: .86;
+  letter-spacing: -.09em;
+}
+
+.conos-hero h1 span {
+  color: var(--orange);
+}
+
+.conos-hero-lede {
+  max-width: 460px;
+  margin: 38px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.conos-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+  margin-top: 33px;
+}
+
+.conos-hero-visual {
+  position: relative;
+  min-height: 660px;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.conos-hero-visual > img {
+  object-fit: cover;
+  object-position: 58% center;
+  filter: saturate(.75) contrast(1.05) brightness(.86);
+}
+
+.conos-hero-visual-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0, 0, 0, .62), transparent 60%), linear-gradient(0deg, rgba(0, 0, 0, .7), transparent 48%);
+}
+
+.conos-hero-mark {
+  position: absolute;
+  top: 43px;
+  left: 43px;
+  color: #fff;
+  font-size: clamp(28px, 3.8vw, 58px);
+  font-weight: 800;
+  letter-spacing: -.07em;
+  line-height: .95;
+}
+
+.conos-hero-mark span {
+  display: block;
+  margin-top: 9px;
+  color: var(--orange);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .18em;
+}
+
+.conos-hero-visual:after {
+  position: absolute;
+  inset: 18px;
+  border: 1px solid rgba(255, 255, 255, .3);
+  content: "";
+  pointer-events: none;
+}
+
+.conos-hero-visual-caption {
+  position: absolute;
+  right: 35px;
+  bottom: 29px;
+  left: 35px;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: rgba(255, 255, 255, .78);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.conos-hero-rail {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 26px;
+  padding: 23px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.conos-hero-rail b {
+  margin-right: 10px;
+  color: var(--orange);
+}
+
+.conos-hero-rail .micro {
+  justify-self: end;
+}
+
+.conos-section-label {
+  margin-bottom: 42px;
+}
+
+.conos-story {
+  padding-block: 125px 135px;
+}
+
+.conos-story-heading,
+.conos-section-heading,
+.conos-history-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(240px, .7fr);
+  align-items: end;
+  gap: 60px;
+}
+
+.conos-story-heading h2,
+.conos-section-heading h2,
+.conos-history-heading h2 {
+  max-width: 820px;
+  font-size: clamp(49px, 6.2vw, 90px);
+  line-height: .95;
+}
+
+.conos-story-heading > p,
+.conos-history-heading > p,
+.conos-section-heading > p {
+  max-width: 300px;
+  margin: 0 0 5px;
+  border-left: 1px solid var(--orange);
+  padding-left: 23px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.conos-story-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9%;
+  margin-top: 88px;
+}
+
+.conos-story-copy {
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.95;
+}
+
+.conos-story-copy p + p {
+  margin-top: 24px;
+}
+
+.conos-story-copy .conos-lead {
+  color: var(--ink);
+  font-size: 25px;
+  letter-spacing: -.035em;
+  line-height: 1.35;
+}
+
+.conos-story-copy .text-link {
+  margin-top: 30px;
+  color: var(--ink);
+}
+
+.conos-principles {
+  padding-block: 0;
+  background: var(--ink);
+  color: #fff;
+}
+
+.conos-principles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.conos-principles-grid > div {
+  min-height: 315px;
+  padding: 35px 30px 35px 0;
+  border-right: 1px solid rgba(255, 255, 255, .18);
+}
+
+.conos-principles-grid > div + div {
+  padding-left: 30px;
+}
+
+.conos-principles-grid > div:last-child {
+  border-right: 0;
+}
+
+.conos-principle-number {
+  color: var(--orange);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.conos-principles-grid h3 {
+  margin: 92px 0 13px;
+  font-size: 33px;
+  letter-spacing: -.05em;
+}
+
+.conos-principles-grid p {
+  max-width: 245px;
+  color: rgba(255, 255, 255, .62);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.conos-products {
+  padding-block: 125px 135px;
+}
+
+.conos-section-heading {
+  margin-bottom: 66px;
+}
+
+.conos-section-heading .conos-section-label {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.conos-product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3px;
+  background: var(--line);
+}
+
+.conos-product-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 720px;
+  padding: 32px;
+  background: #fff;
+  transition: background .35s;
+}
+
+.conos-product-card:hover {
+  background: #fff8f3;
+}
+
+.conos-product-card.is-dark {
+  background: var(--ink);
+  color: #fff;
+}
+
+.conos-product-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: var(--muted);
+}
+
+.conos-product-card.is-dark .conos-product-card-top {
+  color: rgba(255, 255, 255, .55);
+}
+
+.conos-product-number {
+  color: var(--orange);
+  font-size: 11px;
+  letter-spacing: .13em;
+}
+
+.conos-product-card-image {
+  position: relative;
+  height: 330px;
+  margin: 30px -10px 10px;
+  overflow: hidden;
+  background: #f4f4f1;
+}
+
+.conos-product-card.is-dark .conos-product-card-image {
+  background: #252525;
+}
+
+.conos-product-card-image img {
+  padding: 25px;
+  object-fit: contain;
+  transition: transform .6s var(--ease);
+}
+
+.conos-product-card:hover .conos-product-card-image img {
+  transform: scale(1.04);
+}
+
+.conos-product-card-bottom {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 17px;
+}
+
+.conos-product-model {
+  color: var(--orange);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.conos-product-card h3 {
+  max-width: 460px;
+  margin: 15px 0 14px;
+  font-size: clamp(28px, 3vw, 43px);
+  letter-spacing: -.06em;
+  line-height: 1.02;
+}
+
+.conos-product-card p {
+  max-width: 430px;
+  margin-bottom: 26px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.85;
+}
+
+.conos-product-card.is-dark p {
+  color: rgba(255, 255, 255, .65);
+}
+
+.conos-product-card .text-link {
+  margin-top: auto;
+  border-color: var(--line);
+}
+
+.conos-product-card.is-dark .text-link {
+  border-color: rgba(255, 255, 255, .35);
+}
+
+.conos-feature-banner {
+  position: relative;
+  isolation: isolate;
+  min-height: 660px;
+  overflow: hidden;
+  background: var(--ink) url("/assets/img/all-images/about-img4.png") center / cover no-repeat;
+  color: #fff;
+}
+
+.conos-feature-banner:after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, .82), rgba(0, 0, 0, .4) 60%, rgba(0, 0, 0, .55));
+  content: "";
+}
+
+.conos-feature-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 660px;
+}
+
+.conos-feature-inner .eyebrow {
+  color: rgba(255, 255, 255, .62);
+}
+
+.conos-feature-inner h2 {
+  max-width: 900px;
+  margin: 26px 0 48px;
+  font-size: clamp(58px, 8vw, 120px);
+  line-height: .9;
+  letter-spacing: -.08em;
+}
+
+.conos-feature-inner h2 span {
+  color: var(--orange);
+}
+
+.conos-feature-bottom {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 780px;
+  border-top: 1px solid rgba(255, 255, 255, .3);
+  padding-top: 22px;
+}
+
+.conos-feature-bottom p {
+  max-width: 390px;
+  color: rgba(255, 255, 255, .68);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.conos-feature-bottom .text-link {
+  flex-shrink: 0;
+  border-color: rgba(255, 255, 255, .45);
+}
+
+.conos-history {
+  padding-block: 125px 135px;
+}
+
+.conos-history-heading {
+  margin-bottom: 75px;
+}
+
+.conos-timeline {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid var(--line);
+}
+
+.conos-timeline-item {
+  min-height: 190px;
+  padding: 23px 25px 20px 0;
+  border-right: 1px solid var(--line);
+}
+
+.conos-timeline-item + .conos-timeline-item {
+  padding-left: 25px;
+}
+
+.conos-timeline-item:last-child {
+  border-right: 0;
+}
+
+.conos-timeline-item span {
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.conos-timeline-item p {
+  max-width: 210px;
+  margin-top: 53px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.conos-cta {
+  padding-block: 112px 120px;
+  background: var(--soft);
+  border-top: 1px solid var(--line);
+}
+
+.conos-cta-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(260px, .65fr);
+  gap: 9%;
+  align-items: end;
+}
+
+.conos-cta h2 {
+  max-width: 820px;
+  margin-top: 26px;
+  font-size: clamp(48px, 6vw, 84px);
+  line-height: .93;
+  letter-spacing: -.075em;
+}
+
+.conos-cta h2 span {
+  color: var(--orange);
+}
+
+.conos-cta-inner > div:last-child {
+  border-left: 1px solid var(--orange);
+  padding-left: 25px;
+}
+
+.conos-cta-inner > div:last-child p {
+  max-width: 340px;
+  margin-bottom: 27px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+@media (max-width: 1000px) {
+  .conos-hero {
+    padding-inline: 0;
+  }
+
+  .conos-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conos-hero-copy {
+    min-height: 620px;
+    padding: 95px 40px 72px;
+  }
+
+  .conos-hero-visual {
+    min-height: 520px;
+  }
+
+  .conos-hero-rail {
+    margin-inline: 40px;
+  }
+
+  .conos-story-heading,
+  .conos-section-heading,
+  .conos-history-heading,
+  .conos-cta-inner {
+    gap: 40px;
+  }
+
+  .conos-timeline {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 25px;
+  }
+
+  .conos-timeline-item:nth-child(3) {
+    border-right: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .conos-hero-copy {
+    min-height: 590px;
+    padding: 92px 25px 60px;
+  }
+
+  .conos-breadcrumb {
+    margin-bottom: 42px;
+  }
+
+  .conos-hero h1 {
+    font-size: clamp(67px, 19vw, 104px);
+  }
+
+  .conos-hero-lede {
+    font-size: 13px;
+  }
+
+  .conos-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .conos-hero-actions .button {
+    width: 100%;
+  }
+
+  .conos-hero-visual {
+    min-height: 390px;
+  }
+
+  .conos-hero-mark {
+    top: 33px;
+    left: 33px;
+  }
+
+  .conos-hero-visual-caption {
+    right: 25px;
+    bottom: 22px;
+    left: 25px;
+    font-size: 8px;
+  }
+
+  .conos-hero-rail {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-inline: 25px;
+    padding-block: 19px;
+  }
+
+  .conos-hero-rail .micro {
+    justify-self: start;
+  }
+
+  .conos-story,
+  .conos-products,
+  .conos-history {
+    padding-block: 82px 90px;
+  }
+
+  .conos-story-heading,
+  .conos-section-heading,
+  .conos-history-heading,
+  .conos-cta-inner,
+  .conos-story-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .conos-section-label {
+    margin-bottom: 30px;
+  }
+
+  .conos-story-heading h2,
+  .conos-section-heading h2,
+  .conos-history-heading h2,
+  .conos-cta h2 {
+    font-size: clamp(43px, 13vw, 67px);
+  }
+
+  .conos-story-grid {
+    margin-top: 50px;
+  }
+
+  .conos-story-copy .conos-lead {
+    font-size: 21px;
+  }
+
+  .conos-principles-grid,
+  .conos-product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conos-principles-grid > div,
+  .conos-principles-grid > div + div {
+    min-height: 240px;
+    padding: 29px 25px;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .18);
+  }
+
+  .conos-principles-grid > div:last-child {
+    border-bottom: 0;
+  }
+
+  .conos-principles-grid h3 {
+    margin-top: 58px;
+  }
+
+  .conos-section-heading {
+    margin-bottom: 40px;
+  }
+
+  .conos-product-card {
+    min-height: 640px;
+    padding: 23px;
+  }
+
+  .conos-product-card-image {
+    height: 245px;
+    margin-inline: -6px;
+  }
+
+  .conos-feature-banner,
+  .conos-feature-inner {
+    min-height: 590px;
+  }
+
+  .conos-feature-inner {
+    padding-block: 75px;
+  }
+
+  .conos-feature-inner h2 {
+    font-size: clamp(51px, 15vw, 76px);
+  }
+
+  .conos-feature-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .conos-timeline {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 0;
+  }
+
+  .conos-timeline-item,
+  .conos-timeline-item + .conos-timeline-item {
+    min-height: 190px;
+    padding: 20px 16px 15px 0;
+  }
+
+  .conos-timeline-item:nth-child(3) {
+    border-right: 1px solid var(--line);
+  }
+
+  .conos-timeline-item:nth-child(even) {
+    border-right: 0;
+    padding-left: 16px;
+  }
+
+  .conos-timeline-item p {
+    margin-top: 38px;
+  }
+
+  .conos-cta {
+    padding-block: 80px 88px;
+  }
+
+  .conos-cta-inner > div:last-child {
+    padding-left: 18px;
+  }
+}
+
+/* Nucmo Industry 4.0 page: connected tightening, data and operator feedback. */
+.nucmo-page {
+  overflow: hidden;
+}
+
+.nucmo-page em {
+  color: var(--orange);
+  font-style: normal;
+}
+
+.nucmo-hero {
+  padding-top: 98px;
+  background: #f0f1ef;
+}
+
+.nucmo-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 660px;
+}
+
+.nucmo-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 50px 8vw 70px 0;
+}
+
+.nucmo-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 58px;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.nucmo-breadcrumb a:hover {
+  color: var(--orange);
+}
+
+.nucmo-breadcrumb span:nth-child(even) {
+  color: var(--orange);
+}
+
+.nucmo-hero-copy .eyebrow {
+  margin-bottom: 24px;
+}
+
+.nucmo-hero h1 {
+  max-width: 670px;
+  font-size: clamp(79px, 8.7vw, 140px);
+  line-height: .87;
+  letter-spacing: -.09em;
+}
+
+.nucmo-hero h1 span {
+  color: var(--orange);
+}
+
+.nucmo-hero-lede {
+  max-width: 470px;
+  margin: 38px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.nucmo-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 25px;
+  margin-top: 33px;
+}
+
+.nucmo-hero-visual {
+  position: relative;
+  min-height: 660px;
+  overflow: hidden;
+  background: var(--ink);
+  color: #fff;
+}
+
+.nucmo-visual-grid {
+  position: absolute;
+  inset: 0;
+  opacity: .36;
+  background-image: linear-gradient(rgba(255, 255, 255, .09) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .09) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(135deg, #000 10%, transparent 80%);
+}
+
+.nucmo-hero-visual:after {
+  position: absolute;
+  inset: 18px;
+  border: 1px solid rgba(255, 255, 255, .26);
+  content: "";
+  pointer-events: none;
+}
+
+.nucmo-visual-heading {
+  position: absolute;
+  z-index: 2;
+  top: 42px;
+  left: 42px;
+  display: grid;
+  gap: 7px;
+}
+
+.nucmo-visual-heading span {
+  font-size: clamp(31px, 4.5vw, 64px);
+  font-weight: 800;
+  letter-spacing: -.08em;
+  line-height: .9;
+}
+
+.nucmo-visual-heading small {
+  color: var(--orange);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.nucmo-visual-product {
+  position: absolute;
+  inset: 110px 40px 88px;
+}
+
+.nucmo-visual-product img {
+  object-fit: contain;
+  filter: drop-shadow(0 25px 25px rgba(0, 0, 0, .35));
+  mix-blend-mode: screen;
+}
+
+.nucmo-visual-tags {
+  position: absolute;
+  z-index: 2;
+  right: 42px;
+  top: 44px;
+  display: grid;
+  gap: 7px;
+  justify-items: end;
+}
+
+.nucmo-visual-tags span {
+  padding: 4px 8px;
+  border: 1px solid rgba(255, 255, 255, .25);
+  color: rgba(255, 255, 255, .72);
+  font-size: 8px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.nucmo-visual-caption {
+  position: absolute;
+  z-index: 2;
+  right: 35px;
+  bottom: 29px;
+  left: 35px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  color: rgba(255, 255, 255, .72);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.nucmo-hero-rail {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 26px;
+  padding: 23px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.nucmo-hero-rail b {
+  margin-right: 10px;
+  color: var(--orange);
+}
+
+.nucmo-hero-rail .micro {
+  justify-self: end;
+}
+
+.nucmo-section-label {
+  margin-bottom: 42px;
+}
+
+.nucmo-intro {
+  padding-block: 125px 135px;
+}
+
+.nucmo-intro-heading,
+.nucmo-tools-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(240px, .7fr);
+  align-items: end;
+  gap: 60px;
+}
+
+.nucmo-intro-heading h2,
+.nucmo-tools-heading h2,
+.nucmo-process-copy h2,
+.nucmo-cta h2 {
+  max-width: 870px;
+  font-size: clamp(49px, 6.2vw, 90px);
+  line-height: .94;
+  letter-spacing: -.07em;
+}
+
+.nucmo-intro-heading > p,
+.nucmo-tools-heading > p {
+  max-width: 320px;
+  margin: 0 0 5px;
+  border-left: 1px solid var(--orange);
+  padding-left: 23px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.nucmo-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin-top: 82px;
+  border-top: 1px solid var(--line);
+}
+
+.nucmo-feature {
+  position: relative;
+  min-height: 255px;
+  padding: 24px 22px 25px 0;
+  border-right: 1px solid var(--line);
+}
+
+.nucmo-feature + .nucmo-feature {
+  padding-left: 22px;
+}
+
+.nucmo-feature:last-child {
+  border-right: 0;
+}
+
+.nucmo-feature-number {
+  color: var(--orange);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+
+.nucmo-feature h3 {
+  margin: 62px 0 14px;
+  font-size: 20px;
+  letter-spacing: -.04em;
+  line-height: 1.1;
+}
+
+.nucmo-feature p {
+  max-width: 190px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.nucmo-feature > .arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 24px;
+  width: 19px;
+  color: var(--orange);
+}
+
+.nucmo-process {
+  padding-block: 0;
+  background: var(--ink);
+  color: #fff;
+}
+
+.nucmo-process-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: 9%;
+  align-items: center;
+  min-height: 655px;
+}
+
+.nucmo-process-visual {
+  position: relative;
+  height: 490px;
+  overflow: hidden;
+  background: radial-gradient(circle at center, rgba(220, 92, 39, .23), transparent 35%), #252525;
+}
+
+.nucmo-process-visual:before,
+.nucmo-process-visual:after {
+  position: absolute;
+  content: "";
+  background: rgba(255, 255, 255, .12);
+}
+
+.nucmo-process-visual:before {
+  top: 50%;
+  right: 30px;
+  left: 30px;
+  height: 1px;
+}
+
+.nucmo-process-visual:after {
+  top: 30px;
+  bottom: 30px;
+  left: 50%;
+  width: 1px;
+}
+
+.nucmo-process-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border: 1px solid var(--orange);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.nucmo-process-ring--outer {
+  width: 280px;
+  height: 280px;
+  opacity: .65;
+}
+
+.nucmo-process-ring--inner {
+  width: 155px;
+  height: 155px;
+  border-color: rgba(255, 255, 255, .65);
+}
+
+.nucmo-process-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  gap: 7px;
+  justify-items: center;
+  transform: translate(-50%, -50%);
+  color: rgba(255, 255, 255, .65);
+  font-size: 9px;
+  letter-spacing: .18em;
+}
+
+.nucmo-process-center strong {
+  color: var(--orange);
+  font-size: 32px;
+  font-weight: 300;
+  line-height: .8;
+}
+
+.nucmo-process-code,
+.nucmo-process-note {
+  position: absolute;
+  color: rgba(255, 255, 255, .55);
+  font-size: 9px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.nucmo-process-code {
+  top: 25px;
+  left: 25px;
+  color: var(--orange);
+}
+
+.nucmo-process-note {
+  right: 25px;
+  bottom: 23px;
+}
+
+.nucmo-process-copy {
+  padding: 50px 0;
+}
+
+.nucmo-process-copy .eyebrow {
+  margin-bottom: 26px;
+}
+
+.nucmo-process-copy h2 {
+  color: #fff;
+}
+
+.nucmo-process-copy > p:not(.eyebrow) {
+  max-width: 510px;
+  margin-top: 34px;
+  color: rgba(255, 255, 255, .65);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.nucmo-process-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 45px;
+  border-top: 1px solid rgba(255, 255, 255, .2);
+  padding-top: 18px;
+  color: rgba(255, 255, 255, .68);
+  font-size: 9px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.nucmo-process-steps b {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--orange);
+}
+
+.nucmo-tools {
+  padding-block: 125px 135px;
+}
+
+.nucmo-tools-heading {
+  margin-bottom: 75px;
+}
+
+.nucmo-tools-heading .nucmo-section-label {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.nucmo-tools-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  gap: 8%;
+  align-items: center;
+}
+
+.nucmo-tool-image {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+  background: #f1f1ee;
+}
+
+.nucmo-tool-image img {
+  padding: 50px;
+  object-fit: contain;
+}
+
+.nucmo-tool-image:after {
+  position: absolute;
+  inset: 15px;
+  border: 1px solid rgba(23, 23, 23, .22);
+  content: "";
+  pointer-events: none;
+}
+
+.nucmo-tool-image .micro {
+  position: absolute;
+  z-index: 1;
+  bottom: 22px;
+  left: 25px;
+  color: var(--muted);
+}
+
+.nucmo-capability-list {
+  border-top: 1px solid var(--line);
+}
+
+.nucmo-capability {
+  display: grid;
+  grid-template-columns: 33px 1fr 21px;
+  gap: 18px;
+  align-items: start;
+  min-height: 113px;
+  padding-block: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.nucmo-capability > span {
+  color: var(--orange);
+  font-size: 11px;
+  letter-spacing: .12em;
+}
+
+.nucmo-capability h3 {
+  margin: 0 0 7px;
+  font-size: 19px;
+  letter-spacing: -.04em;
+}
+
+.nucmo-capability p {
+  max-width: 340px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.nucmo-capability .arrow {
+  width: 19px;
+  color: var(--orange);
+}
+
+.nucmo-cta {
+  padding-block: 112px 120px;
+  background: var(--soft);
+  border-top: 1px solid var(--line);
+}
+
+.nucmo-cta-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(260px, .65fr);
+  gap: 9%;
+  align-items: end;
+}
+
+.nucmo-cta h2 {
+  margin-top: 26px;
+}
+
+.nucmo-cta h2 span {
+  color: var(--orange);
+}
+
+.nucmo-cta-inner > div:last-child {
+  border-left: 1px solid var(--orange);
+  padding-left: 25px;
+}
+
+.nucmo-cta-inner > div:last-child p {
+  max-width: 340px;
+  margin-bottom: 27px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+@media (max-width: 1000px) {
+  .nucmo-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nucmo-hero-copy {
+    min-height: 620px;
+    padding: 95px 0 72px;
+  }
+
+  .nucmo-hero-visual {
+    min-height: 520px;
+  }
+
+  .nucmo-hero-rail {
+    margin-inline: 40px;
+  }
+
+  .nucmo-intro-heading,
+  .nucmo-tools-heading,
+  .nucmo-cta-inner {
+    gap: 40px;
+  }
+
+  .nucmo-feature-grid {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 25px;
+  }
+
+  .nucmo-feature:nth-child(3) {
+    border-right: 0;
+  }
+
+  .nucmo-process-grid {
+    gap: 45px;
+  }
+}
+
+@media (max-width: 700px) {
+  .nucmo-hero-copy {
+    min-height: 590px;
+    padding: 92px 25px 60px;
+  }
+
+  .nucmo-breadcrumb {
+    margin-bottom: 42px;
+  }
+
+  .nucmo-hero h1 {
+    font-size: clamp(68px, 19vw, 105px);
+  }
+
+  .nucmo-hero-lede {
+    font-size: 13px;
+  }
+
+  .nucmo-hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .nucmo-hero-actions .button {
+    width: 100%;
+  }
+
+  .nucmo-hero-visual {
+    min-height: 390px;
+  }
+
+  .nucmo-visual-heading {
+    top: 33px;
+    left: 33px;
+  }
+
+  .nucmo-visual-tags {
+    top: 34px;
+    right: 33px;
+  }
+
+  .nucmo-visual-product {
+    inset: 90px 20px 70px;
+  }
+
+  .nucmo-visual-caption {
+    right: 25px;
+    bottom: 22px;
+    left: 25px;
+    font-size: 8px;
+  }
+
+  .nucmo-hero-rail {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-inline: 25px;
+    padding-block: 19px;
+  }
+
+  .nucmo-hero-rail .micro {
+    justify-self: start;
+  }
+
+  .nucmo-intro,
+  .nucmo-tools {
+    padding-block: 82px 90px;
+  }
+
+  .nucmo-intro-heading,
+  .nucmo-tools-heading,
+  .nucmo-tools-grid,
+  .nucmo-process-grid,
+  .nucmo-cta-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .nucmo-section-label {
+    margin-bottom: 30px;
+  }
+
+  .nucmo-intro-heading h2,
+  .nucmo-tools-heading h2,
+  .nucmo-process-copy h2,
+  .nucmo-cta h2 {
+    font-size: clamp(43px, 13vw, 67px);
+  }
+
+  .nucmo-feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 52px;
+  }
+
+  .nucmo-feature,
+  .nucmo-feature + .nucmo-feature {
+    min-height: 230px;
+    padding: 21px 15px 22px 0;
+  }
+
+  .nucmo-feature:nth-child(3) {
+    border-right: 1px solid var(--line);
+  }
+
+  .nucmo-feature:nth-child(even) {
+    border-right: 0;
+    padding-left: 15px;
+  }
+
+  .nucmo-feature h3 {
+    margin-top: 48px;
+  }
+
+  .nucmo-process-grid {
+    min-height: 0;
+    padding-block: 75px 82px;
+  }
+
+  .nucmo-process-visual {
+    height: 360px;
+  }
+
+  .nucmo-process-ring--outer {
+    width: 220px;
+    height: 220px;
+  }
+
+  .nucmo-process-ring--inner {
+    width: 120px;
+    height: 120px;
+  }
+
+  .nucmo-process-copy {
+    padding: 0;
+  }
+
+  .nucmo-process-steps {
+    gap: 12px;
+  }
+
+  .nucmo-tools-heading {
+    margin-bottom: 45px;
+  }
+
+  .nucmo-tool-image {
+    height: 350px;
+  }
+
+  .nucmo-tool-image img {
+    padding: 25px;
+  }
+
+  .nucmo-cta {
+    padding-block: 80px 88px;
+  }
+
+  .nucmo-cta-inner > div:last-child {
+    padding-left: 18px;
+  }
+}

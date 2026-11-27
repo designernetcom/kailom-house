@@ -13,6 +13,16 @@ const nextConfig: NextConfig = {
         hostname: "www.paceassemblytools.com",
         pathname: "/images/mountz/torque-sensors/**",
       },
+      {
+        protocol: "https",
+        hostname: "conos.com.tw",
+        pathname: "/wp-content/uploads/**",
+      },
+      {
+        protocol: "https",
+        hostname: "5.imimg.com",
+        pathname: "/data5/SELLER/**",
+      },
     ],
   },
 };
