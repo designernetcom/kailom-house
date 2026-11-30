@@ -9,31 +9,44 @@ import { Arrow } from "./components/site-shared";
 const asset = (name: string) => `/assets/img/all-images/${name}`;
 const categories = [
   {
-    title: "Electric Assembly Tools",
+    title: "Kailom Tools",
     description:
-      "Electric screwdrivers for precision screw fastening and assembly applications",
-    image: "kailom-electric-assembly-tools.png",
-    tag: "Precision fastening",
+      "Impact wrenches, air drills, abrasive tools and air riveters for industrial assembly.",
+    image: "/assets/img/products/impact-wrenches/KW-4134.png",
+    tag: "Pneumatic fastening",
+    href: "/tools/impact-wrenches",
   },
   {
-    title: "Torque Testing",
-    description: "Torque testers for checking the output of fastening tools",
+    title: "Mountz (Tools & Torque Testers)",
+    description:
+      "Torque analyzers, sensors, electric screwdrivers and control tools for verified fastening.",
     image: "kailom-torque-testing.png",
     tag: "Torque verification",
+    href: "/tools/torque-analyzers",
   },
   {
-    title: "Torque Wrenches",
+    title: "Firebird (Pneumatic Tools)",
     description:
-      "Flexible, industrial and interchangeable torque wrenches for tightening applications",
+      "Industrial pneumatic fastening tools for dependable assembly applications.",
+    image: "/assets/img/products/firebird/FB-68D.jpg",
+    tag: "Pneumatic assembly",
+    href: "/tools/firebird",
+  },
+  {
+    title: "FAR (Fastening Tools)",
+    description:
+      "Professional riveting and fastening systems for demanding assembly requirements.",
+    image: "/assets/img/products/far/far-product-range.png",
+    tag: "Fastening systems",
+    href: "/tools/far-tools",
+  },
+  {
+    title: "Torero (Oil Pulse Tools)",
+    description:
+      "Low-reaction oil pulse tools for controlled, repeatable industrial fastening.",
     image: "kailom-torque-wrenches.png",
-    tag: "Reliable assembly",
-  },
-  {
-    title: "Tooling & Accessories",
-    description:
-      "Bits, sockets and interchangeable inserts for different fastening requirements",
-    image: "kailom-tooling-accessories.png",
-    tag: "Application-based sourcing",
+    tag: "Oil pulse control",
+    href: "/tools/torero-oil-pulse-tools",
   },
 ];
 const products = [
@@ -294,7 +307,7 @@ export default function Home() {
                   <a className="button button-orange" href="#products">
                     Explore products <Arrow />
                   </a>
-                  <a className="text-link" href="#contact">
+                  <a className="text-link" href="/contact">
                     Contact us <Arrow />
                   </a>
                 </div>
@@ -437,7 +450,7 @@ export default function Home() {
                   <Image
                     key={item.title}
                     className={index === category ? "is-active" : ""}
-                    src={asset(item.image)}
+                    src={item.image.startsWith("/") ? item.image : asset(item.image)}
                     alt=""
                     fill
                     sizes="(max-width: 700px) 90vw, 48vw"
@@ -450,7 +463,7 @@ export default function Home() {
                 <div className="category-caption">
                   <span className="micro">{categories[category].tag}</span>
                   <h3>{categories[category].title}</h3>
-                  <a className="text-link" href="#showcase">
+                  <a className="text-link" href={categories[category].href}>
                     Explore the catalogue <Arrow />
                   </a>
                 </div>
@@ -460,14 +473,12 @@ export default function Home() {
               </div>
               <div className="category-nav" aria-label="Product categories">
                 {categories.map((item, index) => (
-                  <button
-                    type="button"
+                  <a
                     key={item.title}
                     className={`category-option ${index === category ? "is-active" : ""}`}
+                    href={item.href}
                     onMouseEnter={() => setCategory(index)}
                     onFocus={() => setCategory(index)}
-                    onClick={() => setCategory(index)}
-                    aria-pressed={index === category}
                     aria-controls="category-preview"
                   >
                     <span className="micro">0{index + 1}</span>
@@ -478,12 +489,12 @@ export default function Home() {
                       </span>
                     </span>
                     <Arrow />
-                  </button>
+                  </a>
                 ))}
                 <p className="category-footnote">
                   Tools matched to your requirements.
                   <a
-                    href="#contact"
+                    href="/contact"
                     aria-label="Discuss your tooling requirements"
                   >
                     <Arrow />

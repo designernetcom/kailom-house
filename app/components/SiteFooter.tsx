@@ -1,6 +1,6 @@
 "use client";
 
-import { Arrow, Brand, navItems } from "./site-shared";
+import { Arrow, Brand, navItems, SocialRail } from "./site-shared";
 import { usePathname } from "next/navigation";
 
 export default function SiteFooter({ menuOpen }: { menuOpen: boolean }) {
@@ -46,6 +46,7 @@ export default function SiteFooter({ menuOpen }: { menuOpen: boolean }) {
           </span>
         </div>
       </div>
+      <SocialRail />
     </footer>
   );
 }

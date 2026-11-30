@@ -7,7 +7,12 @@ import SiteFooter from "../../components/SiteFooter";
 import SiteHeader from "../../components/SiteHeader";
 import { Arrow } from "../../components/site-shared";
 
-const nucmoImage = "https://5.imimg.com/data5/SELLER/PDFImage/2023/7/329999264/VJ/JK/WK/966043/nucmo-intelligent-torque-control-electric-screwdrivers-250x250.png";
+const nucmoHeroImage = "https://5.imimg.com/data5/SELLER/PDFImage/2023/7/329999264/VJ/JK/WK/966043/nucmo-intelligent-torque-control-electric-screwdrivers-250x250.png";
+
+const nucmoImages = {
+  electric: "/assets/img/nucmo/nucmo-electric-screwdriver.png",
+  cordless: "/assets/img/nucmo/nucmo-cordless-tightening-tool.png",
+} as const;
 
 const systemFeatures = [
   ["01", "Real-time control", "I/O port for real-time control and data record."],
@@ -90,7 +95,7 @@ export default function NucmoContent() {
             <div className="nucmo-hero-visual">
               <span className="nucmo-visual-grid" aria-hidden="true" />
               <div className="nucmo-visual-heading"><span>NUCMO</span><small>Invented for motion</small></div>
-              <div className="nucmo-visual-product"><Image src={nucmoImage} alt="Nucmo intelligent torque-control electric screwdrivers" fill priority sizes="(max-width: 800px) 78vw, 39vw" unoptimized /></div>
+              <div className="nucmo-visual-product"><Image src={nucmoHeroImage} alt="Nucmo intelligent torque-control electric screwdrivers" fill priority sizes="(max-width: 800px) 78vw, 39vw" unoptimized /></div>
               <div className="nucmo-visual-tags"><span>Torque</span><span>Data</span><span>Control</span></div>
               <div className="nucmo-visual-caption"><span>IFACTORY / INDUSTRY 4.0</span><span>01 / 03</span></div>
             </div>
@@ -118,7 +123,7 @@ export default function NucmoContent() {
         <section className="section nucmo-tools" aria-labelledby="nucmo-tools-title">
           <div className="shell">
             <div className="nucmo-tools-heading"><div><SectionLabel number="02">Brushless electric screwdriver</SectionLabel><h2 id="nucmo-tools-title">A smarter tool<br /><em>at the joint.</em></h2></div><p>Designed for connected tightening workflows, Nucmo intelligent screwdrivers put the fastening strategy and the operator&apos;s next decision closer together.</p></div>
-            <div className="nucmo-tools-grid"><div className="nucmo-tool-image"><Image src={nucmoImage} alt="Nucmo brushless intelligent electric screwdriver range" fill sizes="(max-width: 800px) 92vw, 48vw" unoptimized /><span className="micro">Nucmo / brushless electric screwdriver</span></div><div className="nucmo-capability-list">{toolCapabilities.map(([title, description], index) => <article className="nucmo-capability" key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{description}</p></div><Arrow /></article>)}</div></div>
+            <div className="nucmo-tools-grid"><div className="nucmo-tool-gallery"><figure className="nucmo-tool-image"><Image src={nucmoImages.electric} alt="Nucmo electric screwdriver" fill sizes="(max-width: 800px) 92vw, 24vw" /><span className="micro">Nucmo / electric screwdriver</span></figure><figure className="nucmo-tool-image"><Image src={nucmoImages.cordless} alt="Nucmo cordless tightening tool" fill sizes="(max-width: 800px) 92vw, 24vw" /><span className="micro">Nucmo / cordless tool</span></figure></div><div className="nucmo-capability-list">{toolCapabilities.map(([title, description], index) => <article className="nucmo-capability" key={title}><span>0{index + 1}</span><div><h3>{title}</h3><p>{description}</p></div><Arrow /></article>)}</div></div>
           </div>
         </section>
 
